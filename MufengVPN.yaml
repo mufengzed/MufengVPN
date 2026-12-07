@@ -1,0 +1,477 @@
+# MufengVPN · 基于 CFNext 分组与规则结构 · 节点来自 sub.mufenglab.top 优选订阅
+test-url: 'https://www.gstatic.com/generate_204'
+
+proxies:
+  - {name: FRA-01, server: 130.61.203.115, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-01, server: 141.147.179.64, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-02, server: 141.147.167.44, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-03, server: 158.101.150.74, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-04, server: 141.147.181.148, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-05, server: 152.70.103.145, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-06, server: 131.186.35.189, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-07, server: 168.138.207.64, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-02, server: 158.101.204.41, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-08, server: 132.145.121.175, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-09, server: 141.147.168.159, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-10, server: 141.147.167.44, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-11, server: 138.3.216.67, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-12, server: 141.147.185.149, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-13, server: 151.145.68.104, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-14, server: 132.145.112.168, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-03, server: 150.230.21.156, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-15, server: 140.238.54.166, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-04, server: 152.70.55.20, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-16, server: 131.186.35.189, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-05, server: 152.70.51.214, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-17, server: 140.238.46.138, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-06, server: 150.230.22.53, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-18, server: 151.145.69.174, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-19, server: 158.101.150.126, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-20, server: 141.147.167.40, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-21, server: 141.147.160.221, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-22, server: 132.145.120.118, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-23, server: 131.186.46.75, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-24, server: 158.101.158.238, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-07, server: 141.144.202.98, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-25, server: 158.101.140.154, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-08, server: 152.70.63.210, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-26, server: 132.145.120.197, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-27, server: 158.101.136.239, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: AMS-01, server: 152.70.52.215, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-28, server: 152.70.99.218, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-09, server: 143.47.191.168, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-29, server: 131.186.46.75, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-30, server: 158.101.139.42, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-31, server: 158.101.155.115, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-32, server: 131.186.34.244, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-10, server: 141.147.16.152, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-33, server: 158.101.146.203, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-34, server: 151.145.64.170, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-11, server: 140.238.80.153, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-35, server: 141.147.174.190, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-36, server: 131.186.58.151, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-12, server: 132.226.214.48, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-37, server: 152.70.99.187, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-38, server: 131.186.43.207, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-39, server: 158.101.139.42, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-40, server: 158.101.137.74, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-41, server: 140.238.32.238, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-42, server: 132.145.113.148, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-43, server: 158.101.90.190, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-44, server: 152.70.98.174, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-45, server: 151.145.69.174, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-13, server: 141.147.36.12, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-46, server: 152.70.107.26, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-14, server: 130.162.54.206, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-15, server: 143.47.225.135, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-16, server: 89.168.103.247, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-17, server: 132.145.246.174, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-47, server: 158.101.154.70, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: AMS-02, server: 144.21.32.193, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-18, server: 130.61.199.164, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-48, server: 158.101.137.74, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-49, server: 151.145.74.199, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-50, server: 141.147.169.131, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-19, server: 150.230.118.12, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-20, server: 130.162.58.1, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-51, server: 138.3.222.204, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-21, server: 89.168.70.226, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-52, server: 151.145.75.28, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-22, server: 130.162.51.114, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-53, server: 158.101.155.246, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-54, server: 158.101.150.74, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-23, server: 141.148.233.181, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-55, server: 131.186.47.223, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-56, server: 141.147.175.230, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-57, server: 131.186.35.189, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-58, server: 158.101.88.214, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-59, server: 158.101.146.160, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-60, server: 131.186.43.207, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-24, server: 89.168.84.8, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-61, server: 158.101.158.251, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-62, server: 132.145.123.112, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-25, server: 129.159.197.137, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: AMS-03, server: 138.2.163.29, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-63, server: 138.3.217.39, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-64, server: 138.3.217.39, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-65, server: 151.145.70.28, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 美国-01, server: 138.2.151.106, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-66, server: 131.186.62.26, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-26, server: 158.178.153.217, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-67, server: 131.186.63.127, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-27, server: 144.21.38.144, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-28, server: 141.148.230.246, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-68, server: 131.186.46.75, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-69, server: 132.145.121.123, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-70, server: 138.3.220.4, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-71, server: 141.147.191.132, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-72, server: 131.186.41.255, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-73, server: 132.145.123.112, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-74, server: 141.147.182.76, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-75, server: 138.3.220.4, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-76, server: 132.145.123.112, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-29, server: 193.123.37.159, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-77, server: 158.101.146.160, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-78, server: 131.186.63.184, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-79, server: 158.101.155.115, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-80, server: 131.186.34.244, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-30, server: 143.47.231.135, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-81, server: 168.138.200.159, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-31, server: 141.144.207.208, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-82, server: 138.3.211.101, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-83, server: 141.147.179.64, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: AMS-04, server: 141.144.204.27, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-32, server: 158.101.209.25, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-84, server: 158.101.149.81, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-85, server: 132.145.122.95, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-86, server: 131.186.44.38, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-87, server: 132.145.127.21, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-88, server: 158.101.65.24, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-89, server: 138.3.210.114, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-90, server: 138.3.211.101, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-91, server: 158.101.150.74, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-33, server: 141.144.243.135, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-92, server: 141.147.182.76, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-93, server: 158.101.155.246, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-94, server: 141.147.169.131, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-95, server: 132.145.121.34, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-34, server: 141.147.1.240, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-96, server: 132.145.120.115, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-97, server: 158.101.70.155, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-98, server: 141.147.160.221, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-99, server: 158.101.142.103, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-35, server: 141.144.199.118, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-100, server: 131.186.61.45, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-36, server: 129.159.243.227, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-37, server: 132.145.253.30, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-101, server: 151.145.65.203, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-102, server: 132.145.123.143, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-103, server: 141.147.174.7, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-104, server: 158.101.142.103, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-38, server: 138.2.167.137, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-105, server: 132.145.126.204, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-106, server: 132.145.126.21, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-107, server: 158.101.133.129, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-39, server: 141.147.36.52, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-108, server: 151.145.74.56, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-109, server: 141.147.191.211, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-110, server: 138.3.222.204, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-111, server: 138.3.220.4, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-112, server: 141.147.169.131, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-113, server: 151.145.68.104, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-114, server: 151.145.66.219, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-40, server: 141.147.53.146, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-41, server: 138.2.153.254, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-42, server: 132.226.203.199, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-115, server: 141.147.165.179, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-116, server: 141.147.186.210, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-117, server: 138.3.214.43, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: FRA-43, server: 140.238.80.225, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - {name: 日本-118, server: 158.101.150.74, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+
+mode: rule
+port: 7890
+socks-port: 7891
+redir-port: 7892
+mixed-port: 7893
+tproxy-port: 7895
+ipv6: true
+allow-lan: true
+unified-delay: false
+tcp-concurrent: true
+log-level: warning
+bind-address: '*'
+find-process-mode: 'always'
+keep-alive-interval: 15
+keep-alive-idle: 600
+
+# 认证配置（默认凭据请务必修改！）
+authentication:
+  - mihomo:cfn-4f4a5b18922df161b28a
+skip-auth-prefixes:
+  - 192.168.1.0/24
+  - 192.168.31.0/24
+  - 192.168.100.0/24
+  - 127.0.0.1/8
+
+# 实验性功能
+experimental:
+  quic-go-disable-gso: true
+
+# 管理面板配置
+external-ui-url: https://github.com/Zephyruso/zashboard/releases/latest/download/dist.zip
+external-ui-name: zashboard
+external-ui: ui
+external-controller: 127.0.0.1:9090
+secret: cfn-4f4a5b18922df161b28a    # 自动派生；也可用 CLASH_SECRET 覆盖
+# 允许网页面板跨域访问
+external-controller-cors:
+  allow-origins:
+    - "*"
+  allow-private-network: true
+
+# 配置存储
+profile:
+  store-selected: true
+  store-fake-ip: true
+
+# geosite / geoip 数据源（GEOSITE 规则依赖；MetaCubeX 官方规则库，GitHub release 官方源）
+geox-url:
+  geoip: "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.dat"
+  geosite: "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat"
+  mmdb: "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/country.mmdb"
+
+# 流量嗅探
+sniffer:
+  enable: true
+  force-dns-mapping: true   # 强制 DNS 映射，提高分流准确度
+  parse-pure-ip: true       # 解析纯 IP 连接
+  override-destination: true
+  sniff:
+    HTTP:
+      ports: [80, 8080-8880]
+    TLS:
+      ports: [443, 8443]
+    QUIC:
+      ports: [443, 8443]
+  skip-domain:
+    - "+.push.apple.com"
+
+# TUN模式配置
+tun:
+  enable: false
+  stack: mixed
+  mtu: 1480
+  dns-hijack:
+    - "any:53"
+    - "tcp://any:53"
+  udp-timeout: 300
+  auto-route: true
+  strict-route: true
+  auto-redirect: true
+  auto-detect-interface: true
+  # 提示：系统级防泄露的最强手段是开启 TUN（自动劫持全部 DNS 流量）；
+  # 不开 TUN 时，请把系统 / LAN 设备的 DNS 指向 127.0.0.1:53（本机）或本机局域网 IP:53。
+
+hosts:
+  miwifi.com: 192.168.31.2
+  "epdg.epc.mnc010.mcc234.pub.3gppnetwork.org": [87.194.8.8, 87.194.88.8, 87.194.89.8, 87.194.9.8]
+  services.googleapis.cn: services.googleapis.com
+  cn.bing.com: www4.bing.com
+
+# ==================== DNS 配置 ====================
+# 防泄露要点：
+#   1) respect-rules: true：DNS 服务器连接遵循路由规则（国外 DoH 走隧道、国内 DoH 直连），
+#      解析行为与规则分流一致，避免“规则走出口、解析却直连”的泄露。
+#   2) 默认 nameserver 用国内 DoH；只有“将走出口”的规则集才用国外 DoH，
+#      且其域名在 rules 中显式固定走出口。
+#   3) fake-ip-filter 补齐系统连通性检测 / 时间同步 / 运营商登录等域名，防止系统误判断网而回退运营商 DNS。
+dns:
+  enable: true
+  listen: 0.0.0.0:53        # 本机 / LAN 设备可把 DNS 指向此地址，避免走运营商 DNS
+  ipv6: true
+  prefer-h3: false          # respect-rules 下官方不推荐 DoH3；且 QUIC 已被规则拦截
+  cache-algorithm: arc      # 性能更优的 ARC 缓存算法
+  cache-size: 4096
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+    - "+.lan"
+    - "+.local"
+    - "+.localhost"
+    - "+.home.arpa"
+    - "+.internal"
+    # 系统连通性检测（防止 fake-ip 导致“无网络”判断，回退 ISP DNS 造成泄露）
+    - "+.msftconnecttest.com"
+    - "+.msftncsi.com"          # 通配已覆盖 dns.msftncsi.com
+    - "captive.apple.com"
+    - "connectivitycheck.gstatic.com"
+    - "detectportal.firefox.com"
+    # 时间同步
+    - "time.nist.gov"
+    - "+.pool.ntp.org"
+    - "time.*.com"              # 通配已覆盖 time.windows.com
+    - "ntp.*.com"               # 通配已覆盖 ntp.ubuntu.com
+    # 运营商 Wi-Fi 登录页
+    - "+.cmpassport.com"
+    - "id6.me"
+    - "open.e.189.cn"
+    - "mdn.open.wo.cn"
+    - "opencloud.wostore.cn"
+    - "auth.wosms.cn"
+    - "+.10099.com.cn"
+    # 原配置保留项
+    - "+.market.xiaomi.com"
+    - "+.pub.3gppnetwork.org"
+    - "+.push.apple.com"
+    - "+.bing.com"
+    - "+.miwifi.com"
+    - "+.docker.io"
+    # 国内应用登录（+.qq.com 已覆盖 localhost.ptlogin2.qq.com）
+    - "+.qq.com"
+    # 直连 / 国内类规则集：返回真实 IP
+    - rule-set:Direct
+    - rule-set:Private
+    - rule-set:China
+    - geosite:cn                # 国内域名返回真实 IP（geosite 库兜底，防 fake-ip 干扰国内应用）
+  use-hosts: true
+  respect-rules: true
+  # 引导用 DNS（解析 DoH/DoT 服务器自身的域名），必须是 IP
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  # 默认解析：未命中 nameserver-policy 的域名（国内 DoH，直连）
+  nameserver:
+    - "https://dns.alidns.com/dns-query"
+    - "https://doh.pub/dns-query"
+  # 直连出口的解析
+  direct-nameserver:
+    - "https://dns.alidns.com/dns-query"
+    - "https://doh.pub/dns-query"
+  # 解析节点域名（防套娃 / 防循环，用国内直连可达的 DoH）
+  proxy-server-nameserver:
+    - "https://dns.alidns.com/dns-query"
+    - "https://doh.pub/dns-query"
+  nameserver-policy:
+    # 广告域名直接返回空应答
+    "rule-set:Advertising,AWAvenueAds": rcode://success
+    # 直连类：国内 DoH（微软已并入直连，微软域名走国内解析后直连）
+    "rule-set:Direct,Private,China,Microsoft":
+      - "https://dns.alidns.com/dns-query"
+      - "https://doh.pub/dns-query"
+    # 走出口类：国外 DoH（连接本身经隧道，不直连暴露查询）
+    "rule-set:AI,Telegram,Twitter,SocialMedia,Netflix,YouTube,Spotify,TikTok,disney,Google,Proxy":
+      - "https://dns.google/dns-query"
+      - "https://cloudflare-dns.com/dns-query"
+
+# ==================== 监听器 ====================
+listeners:
+  # Shadowsocks监听器 - 远程连接家庭网络，端口和密码使用时请修改（默认密码请勿用于公网）
+  - {name: SS-IN,  type: shadowsocks, listen: '::', port: 10000, udp: true, password: Xf3#Lp9WqZ, cipher: aes-256-gcm}
+  # Mixed监听器 - 分地区专用端口 玩法：本地客户端或插件，实现分地区访问
+  - {name: MIXED-R0, type: mixed, port: 50000, proxy: 其它节点}
+  - {name: MIXED-KR, type: mixed, port: 50001, proxy: 韩国节点}
+  - {name: MIXED-JP, type: mixed, port: 50002, proxy: 日本节点}
+  - {name: MIXED-SG, type: mixed, port: 50003, proxy: 新加坡节点}
+  - {name: MIXED-US, type: mixed, port: 50004, proxy: 美国节点}
+  - {name: MIXED-HK, type: mixed, port: 50005, proxy: 香港节点}
+  - {name: MIXED-TW, type: mixed, port: 50006, proxy: 台湾节点}
+  - {name: MIXED-AL, type: mixed, port: 50007, proxy: 一键连接}
+
+# ==================== 策略组 ====================
+
+proxy-groups:
+  - {name: 一键连接, type: select, proxies: [自动选择, 故障转移, 其它节点, 日本节点, 美国节点, 全部节点, 直接连接]}
+  - {name: 自动选择, type: url-test, include-all: true, url: 'https://www.gstatic.com/generate_204', interval: 1200, timeout: 8000, expected-status: '204', lazy: true, hidden: true, empty-fallback: REJECT}
+  - {name: 故障转移, type: fallback, proxies: [其它节点, 日本节点, 美国节点, 全部节点], url: 'https://www.gstatic.com/generate_204', interval: 1200, timeout: 8000, expected-status: '204', lazy: true, empty-fallback: REJECT}
+  - {name: 其它节点, type: select, proxies: [其它自动, FRA-01, FRA-02, FRA-03, FRA-04, FRA-05, FRA-06, FRA-07, FRA-08, FRA-09, FRA-10, FRA-11, FRA-12, FRA-13, FRA-14, FRA-15, FRA-16, FRA-17, FRA-18, FRA-19, FRA-20, FRA-21, FRA-22, FRA-23, FRA-24, FRA-25, FRA-26, FRA-27, FRA-28, FRA-29, FRA-30, FRA-31, FRA-32, FRA-33, FRA-34, FRA-35, FRA-36, FRA-37, FRA-38, FRA-39, FRA-40, FRA-41, FRA-42, FRA-43, AMS-01, AMS-02, AMS-03, AMS-04]}
+  - {name: 其它自动, type: url-test, proxies: [FRA-01, FRA-02, FRA-03, FRA-04, FRA-05, FRA-06, FRA-07, FRA-08, FRA-09, FRA-10, FRA-11, FRA-12, FRA-13, FRA-14, FRA-15, FRA-16, FRA-17, FRA-18, FRA-19, FRA-20, FRA-21, FRA-22, FRA-23, FRA-24, FRA-25, FRA-26, FRA-27, FRA-28, FRA-29, FRA-30, FRA-31, FRA-32, FRA-33, FRA-34, FRA-35, FRA-36, FRA-37, FRA-38, FRA-39, FRA-40, FRA-41, FRA-42, FRA-43, AMS-01, AMS-02, AMS-03, AMS-04], url: 'https://www.gstatic.com/generate_204', interval: 0, lazy: true, empty-fallback: REJECT, hidden: true}
+  - {name: 日本节点, type: select, proxies: [日本自动, 日本-01, 日本-02, 日本-03, 日本-04, 日本-05, 日本-06, 日本-07, 日本-08, 日本-09, 日本-10, 日本-11, 日本-12, 日本-13, 日本-14, 日本-15, 日本-16, 日本-17, 日本-18, 日本-19, 日本-20, 日本-21, 日本-22, 日本-23, 日本-24, 日本-25, 日本-26, 日本-27, 日本-28, 日本-29, 日本-30, 日本-31, 日本-32, 日本-33, 日本-34, 日本-35, 日本-36, 日本-37, 日本-38, 日本-39, 日本-40, 日本-41, 日本-42, 日本-43, 日本-44, 日本-45, 日本-46, 日本-47, 日本-48, 日本-49, 日本-50, 日本-51, 日本-52, 日本-53, 日本-54, 日本-55, 日本-56, 日本-57, 日本-58, 日本-59, 日本-60, 日本-61, 日本-62, 日本-63, 日本-64, 日本-65, 日本-66, 日本-67, 日本-68, 日本-69, 日本-70, 日本-71, 日本-72, 日本-73, 日本-74, 日本-75, 日本-76, 日本-77, 日本-78, 日本-79, 日本-80, 日本-81, 日本-82, 日本-83, 日本-84, 日本-85, 日本-86, 日本-87, 日本-88, 日本-89, 日本-90, 日本-91, 日本-92, 日本-93, 日本-94, 日本-95, 日本-96, 日本-97, 日本-98, 日本-99, 日本-100, 日本-101, 日本-102, 日本-103, 日本-104, 日本-105, 日本-106, 日本-107, 日本-108, 日本-109, 日本-110, 日本-111, 日本-112, 日本-113, 日本-114, 日本-115, 日本-116, 日本-117, 日本-118]}
+  - {name: 日本自动, type: url-test, proxies: [日本-01, 日本-02, 日本-03, 日本-04, 日本-05, 日本-06, 日本-07, 日本-08, 日本-09, 日本-10, 日本-11, 日本-12, 日本-13, 日本-14, 日本-15, 日本-16, 日本-17, 日本-18, 日本-19, 日本-20, 日本-21, 日本-22, 日本-23, 日本-24, 日本-25, 日本-26, 日本-27, 日本-28, 日本-29, 日本-30, 日本-31, 日本-32, 日本-33, 日本-34, 日本-35, 日本-36, 日本-37, 日本-38, 日本-39, 日本-40, 日本-41, 日本-42, 日本-43, 日本-44, 日本-45, 日本-46, 日本-47, 日本-48, 日本-49, 日本-50, 日本-51, 日本-52, 日本-53, 日本-54, 日本-55, 日本-56, 日本-57, 日本-58, 日本-59, 日本-60, 日本-61, 日本-62, 日本-63, 日本-64, 日本-65, 日本-66, 日本-67, 日本-68, 日本-69, 日本-70, 日本-71, 日本-72, 日本-73, 日本-74, 日本-75, 日本-76, 日本-77, 日本-78, 日本-79, 日本-80, 日本-81, 日本-82, 日本-83, 日本-84, 日本-85, 日本-86, 日本-87, 日本-88, 日本-89, 日本-90, 日本-91, 日本-92, 日本-93, 日本-94, 日本-95, 日本-96, 日本-97, 日本-98, 日本-99, 日本-100, 日本-101, 日本-102, 日本-103, 日本-104, 日本-105, 日本-106, 日本-107, 日本-108, 日本-109, 日本-110, 日本-111, 日本-112, 日本-113, 日本-114, 日本-115, 日本-116, 日本-117, 日本-118], url: 'https://www.gstatic.com/generate_204', interval: 0, lazy: true, empty-fallback: REJECT, hidden: true}
+  - {name: 美国节点, type: select, proxies: [美国自动, 美国-01]}
+  - {name: 美国自动, type: url-test, proxies: [美国-01], url: 'https://www.gstatic.com/generate_204', interval: 0, lazy: true, empty-fallback: REJECT, hidden: true}
+  - {name: 全部节点, type: select, include-all: true, proxies: [自动选择]}
+  - {name: 直接连接, type: select, proxies: [DIRECT]}
+
+
+
+
+# ==================== 规则路由 ====================
+rules:
+  # 本订阅域名必须直连：客户端（Clash Verge 等）拉取/更新订阅走的是系统代理（=本 Clash 自身），
+  # 规则里若没有 DIRECT 放行，请求会被送进代理节点 → 自指循环 → TLS 握手被断（tls handshake eof）→ 导入/更新失败
+  - DOMAIN,cf.mufenglab.top,DIRECT
+  - DOMAIN-SUFFIX,pages.dev,DIRECT
+  - DOMAIN-SUFFIX,workers.dev,DIRECT
+  # 广告拦截（常用：直接拒绝；如需临时放行可改为一键连接）
+  - RULE-SET,Tracking,REJECT
+  - RULE-SET,AWAvenueAds,REJECT
+  - RULE-SET,Advertising,REJECT
+  - GEOSITE,category-ads-all,REJECT        # geosite 广告分类兜底（v2ray 标准库，覆盖面广）
+
+  # DNS 服务器域名：解析通道固定，避免 DNS 流量走错路径（防泄露关键）
+  - DOMAIN-SUFFIX,alidns.com,直接连接
+  - DOMAIN-SUFFIX,doh.pub,直接连接
+  - DOMAIN,dns.google,一键连接
+  - DOMAIN,cloudflare-dns.com,一键连接
+
+  # 大陆直连优先（置于国外服务规则之前：大陆应用一律直连，不被国外服务规则集抢先命中）
+  - RULE-SET,Private,直接连接
+  - RULE-SET,Direct,直接连接
+  - RULE-SET,Download,直接连接
+  - RULE-SET,AppleCN,直接连接
+  - RULE-SET,Microsoft,直接连接        # 微软全家桶直连（Office / OneDrive / Windows 更新 / Teams / Xbox 等）
+  - RULE-SET,China,直接连接             # 国内域名直连
+  - GEOSITE,CN,直接连接                  # geosite 国内域名兜底（覆盖规则集未收录的国内域名，先于 GEOIP 命中）
+  # 常用国外服务（统一走一键连接）
+  - RULE-SET,AI,一键连接
+  - RULE-SET,Telegram,一键连接
+  - RULE-SET,Twitter,一键连接
+  - RULE-SET,SocialMedia,一键连接
+  - RULE-SET,Netflix,一键连接
+  - RULE-SET,YouTube,一键连接
+  - RULE-SET,Spotify,一键连接
+  - RULE-SET,TikTok,一键连接
+  - RULE-SET,disney,一键连接
+  - RULE-SET,Google,一键连接
+  - RULE-SET,github,一键连接
+  - RULE-SET,Proxy,一键连接
+
+  # IP规则
+  - RULE-SET,PrivateIP,直接连接,no-resolve
+  - RULE-SET,TelegramIP,一键连接,no-resolve
+  - RULE-SET,ProxyIP,一键连接,no-resolve
+  - RULE-SET,ChinaIP,直接连接,no-resolve
+
+  # 大陆 IP 兜底直连：覆盖规则集未收录的域名 / 纯 IP 连接的大陆应用（GEOIP 库覆盖面更全）
+  - GEOIP,CN,直接连接,no-resolve
+
+  # 兜底规则：其余（国外）走一键连接
+  - MATCH,一键连接
+
+# ==================== 规则集 ====================
+# 规则集行为模板
+BehaviorDN: &BehaviorDN {type: http, behavior: domain, format: mrs, interval: 86400}
+BehaviorDY: &BehaviorDY {type: http, behavior: domain, format: yaml, interval: 86400}
+BehaviorIP: &BehaviorIP {type: http, behavior: ipcidr, format: mrs, interval: 86400}
+ClassicalYaml: &ClassicalYaml {type: http, behavior: classical, interval: 3600, format: yaml, proxy: DIRECT}
+BehaviorCL: &BehaviorCL {type: http, behavior: classical, interval: 86400, format: yaml, proxy: DIRECT}   # 经典规则集（blackmatrix7 等，DOMAIN/DOMAIN-SUFFIX/DOMAIN-KEYWORD/PROCESS-NAME）
+
+# 规则提供者（仅保留常用）
+# ★ 同域代下：url 指向 https://cf.mufenglab.top/crules/3143c04c5861（生成时替换为 https://<当前订阅域名>/crules）——
+#   客户端导入/更新零外部直连（不开梯子也能完成导入）；上游仓库资源由 Worker 服务端拉取，
+#   KV 缓存 + 进程内缓存，客户端不再每次直连外站下载（见 serveCrule / RULE_SOURCES）
+rule-providers:
+  # 广告
+  Tracking:       {<<: *BehaviorDN, url: https://cf.mufenglab.top/crules/3143c04c5861/Tracking.mrs}
+  Advertising:    {<<: *BehaviorDN, url: https://cf.mufenglab.top/crules/3143c04c5861/Advertising.mrs}
+  AWAvenueAds:    {<<: *BehaviorDY, url: https://cf.mufenglab.top/crules/3143c04c5861/AWAvenueAds.yaml}
+  # 直连 / 国内
+  Direct:         {<<: *BehaviorDN, url: https://cf.mufenglab.top/crules/3143c04c5861/Direct.mrs}
+  Private:        {<<: *BehaviorDN, url: https://cf.mufenglab.top/crules/3143c04c5861/Private.mrs}
+  Download:       {<<: *BehaviorDN, url: https://cf.mufenglab.top/crules/3143c04c5861/Download.mrs}
+  AppleCN:        {<<: *BehaviorDN, url: https://cf.mufenglab.top/crules/3143c04c5861/AppleCN.mrs}
+  China:          {<<: *BehaviorCL, url: https://cf.mufenglab.top/crules/3143c04c5861/China.yaml}   # 大陆直连全量：ChinaMaxNoIP（11万+ 域名，含大陆可达国际服务），每日更新
+  # 常用国外服务
+  AI:             {<<: *BehaviorDN, url: https://cf.mufenglab.top/crules/3143c04c5861/AI.mrs}
+  Telegram:       {<<: *BehaviorDN, url: https://cf.mufenglab.top/crules/3143c04c5861/Telegram.mrs}
+  Twitter:        {<<: *BehaviorDN, url: https://cf.mufenglab.top/crules/3143c04c5861/Twitter.mrs}
+  SocialMedia:    {<<: *BehaviorDN, url: https://cf.mufenglab.top/crules/3143c04c5861/SocialMedia.mrs}
+  Netflix:        {<<: *BehaviorDN, url: https://cf.mufenglab.top/crules/3143c04c5861/Netflix.mrs}
+  YouTube:        {<<: *BehaviorDN, url: https://cf.mufenglab.top/crules/3143c04c5861/YouTube.mrs}
+  Google:         {<<: *BehaviorDN, url: https://cf.mufenglab.top/crules/3143c04c5861/Google.mrs}
+  Microsoft:      {<<: *BehaviorCL, url: https://cf.mufenglab.top/crules/3143c04c5861/Microsoft.yaml}   # 微软全家桶全量：blackmatrix7（Office/OneDrive/Xbox/Teams/Skype/Bing/Azure 等）
+  Proxy:          {<<: *BehaviorDN, url: https://cf.mufenglab.top/crules/3143c04c5861/Proxy.mrs}
+  # 媒体（DustinWin）
+  Spotify:        {<<: *BehaviorDN, url: https://cf.mufenglab.top/crules/3143c04c5861/Spotify.mrs}
+  TikTok:         {<<: *BehaviorDN, url: https://cf.mufenglab.top/crules/3143c04c5861/TikTok.mrs}
+  disney:         {<<: *BehaviorDN, url: https://cf.mufenglab.top/crules/3143c04c5861/disney.mrs}
+  # GitHub
+  github:          {<<: *ClassicalYaml, url: https://cf.mufenglab.top/crules/3143c04c5861/github.yaml}
+  # IP规则
+  PrivateIP:      {<<: *BehaviorIP, url: https://cf.mufenglab.top/crules/3143c04c5861/PrivateIP.mrs}
+  TelegramIP:     {<<: *BehaviorIP, url: https://cf.mufenglab.top/crules/3143c04c5861/TelegramIP.mrs}
+  ProxyIP:        {<<: *BehaviorIP, url: https://cf.mufenglab.top/crules/3143c04c5861/ProxyIP.mrs}
+  ChinaIP:        {<<: *BehaviorIP, url: https://cf.mufenglab.top/crules/3143c04c5861/ChinaIP.mrs}
+
+# ==================== EOF ====================
