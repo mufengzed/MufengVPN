@@ -1,174 +1,4811 @@
-# MufengVPN · 基于 CFNext 分组与规则结构 · 节点来自 sub.mufenglab.top 优选订阅
+# CFNext 订阅 v3.1.8 · 机房 EWR(美国) · 访客 US(美国) · 节点 300 个
 test-url: 'https://www.gstatic.com/generate_204'
-
 proxies:
-  - {name: FRA-01, server: 130.61.203.115, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-01, server: 141.147.179.64, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-02, server: 141.147.167.44, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-03, server: 158.101.150.74, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-04, server: 141.147.181.148, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-05, server: 152.70.103.145, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-06, server: 131.186.35.189, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-07, server: 168.138.207.64, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-02, server: 158.101.204.41, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-08, server: 132.145.121.175, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-09, server: 141.147.168.159, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-10, server: 141.147.167.44, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-11, server: 138.3.216.67, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-12, server: 141.147.185.149, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-13, server: 151.145.68.104, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-14, server: 132.145.112.168, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-03, server: 150.230.21.156, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-15, server: 140.238.54.166, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-04, server: 152.70.55.20, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-16, server: 131.186.35.189, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-05, server: 152.70.51.214, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-17, server: 140.238.46.138, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-06, server: 150.230.22.53, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-18, server: 151.145.69.174, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-19, server: 158.101.150.126, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-20, server: 141.147.167.40, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-21, server: 141.147.160.221, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-22, server: 132.145.120.118, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-23, server: 131.186.46.75, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-24, server: 158.101.158.238, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-07, server: 141.144.202.98, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-25, server: 158.101.140.154, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-08, server: 152.70.63.210, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-26, server: 132.145.120.197, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-27, server: 158.101.136.239, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: AMS-01, server: 152.70.52.215, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-28, server: 152.70.99.218, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-09, server: 143.47.191.168, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-29, server: 131.186.46.75, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-30, server: 158.101.139.42, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-31, server: 158.101.155.115, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-32, server: 131.186.34.244, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-10, server: 141.147.16.152, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-33, server: 158.101.146.203, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-34, server: 151.145.64.170, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-11, server: 140.238.80.153, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-35, server: 141.147.174.190, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-36, server: 131.186.58.151, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-12, server: 132.226.214.48, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-37, server: 152.70.99.187, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-38, server: 131.186.43.207, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-39, server: 158.101.139.42, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-40, server: 158.101.137.74, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-41, server: 140.238.32.238, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-42, server: 132.145.113.148, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-43, server: 158.101.90.190, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-44, server: 152.70.98.174, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-45, server: 151.145.69.174, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-13, server: 141.147.36.12, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-46, server: 152.70.107.26, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-14, server: 130.162.54.206, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-15, server: 143.47.225.135, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-16, server: 89.168.103.247, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-17, server: 132.145.246.174, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-47, server: 158.101.154.70, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: AMS-02, server: 144.21.32.193, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-18, server: 130.61.199.164, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-48, server: 158.101.137.74, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-49, server: 151.145.74.199, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-50, server: 141.147.169.131, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-19, server: 150.230.118.12, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-20, server: 130.162.58.1, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-51, server: 138.3.222.204, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-21, server: 89.168.70.226, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-52, server: 151.145.75.28, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-22, server: 130.162.51.114, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-53, server: 158.101.155.246, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-54, server: 158.101.150.74, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-23, server: 141.148.233.181, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-55, server: 131.186.47.223, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-56, server: 141.147.175.230, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-57, server: 131.186.35.189, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-58, server: 158.101.88.214, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-59, server: 158.101.146.160, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-60, server: 131.186.43.207, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-24, server: 89.168.84.8, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-61, server: 158.101.158.251, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-62, server: 132.145.123.112, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-25, server: 129.159.197.137, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: AMS-03, server: 138.2.163.29, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-63, server: 138.3.217.39, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-64, server: 138.3.217.39, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-65, server: 151.145.70.28, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 美国-01, server: 138.2.151.106, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-66, server: 131.186.62.26, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-26, server: 158.178.153.217, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-67, server: 131.186.63.127, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-27, server: 144.21.38.144, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-28, server: 141.148.230.246, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-68, server: 131.186.46.75, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-69, server: 132.145.121.123, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-70, server: 138.3.220.4, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-71, server: 141.147.191.132, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-72, server: 131.186.41.255, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-73, server: 132.145.123.112, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-74, server: 141.147.182.76, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-75, server: 138.3.220.4, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-76, server: 132.145.123.112, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-29, server: 193.123.37.159, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-77, server: 158.101.146.160, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-78, server: 131.186.63.184, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-79, server: 158.101.155.115, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-80, server: 131.186.34.244, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-30, server: 143.47.231.135, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-81, server: 168.138.200.159, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-31, server: 141.144.207.208, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-82, server: 138.3.211.101, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-83, server: 141.147.179.64, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: AMS-04, server: 141.144.204.27, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-32, server: 158.101.209.25, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-84, server: 158.101.149.81, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-85, server: 132.145.122.95, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-86, server: 131.186.44.38, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-87, server: 132.145.127.21, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-88, server: 158.101.65.24, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-89, server: 138.3.210.114, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-90, server: 138.3.211.101, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-91, server: 158.101.150.74, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-33, server: 141.144.243.135, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-92, server: 141.147.182.76, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-93, server: 158.101.155.246, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-94, server: 141.147.169.131, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-95, server: 132.145.121.34, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-34, server: 141.147.1.240, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-96, server: 132.145.120.115, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-97, server: 158.101.70.155, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-98, server: 141.147.160.221, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-99, server: 158.101.142.103, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-35, server: 141.144.199.118, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-100, server: 131.186.61.45, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-36, server: 129.159.243.227, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-37, server: 132.145.253.30, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-101, server: 151.145.65.203, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-102, server: 132.145.123.143, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-103, server: 141.147.174.7, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-104, server: 158.101.142.103, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-38, server: 138.2.167.137, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-105, server: 132.145.126.204, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-106, server: 132.145.126.21, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-107, server: 158.101.133.129, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-39, server: 141.147.36.52, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-108, server: 151.145.74.56, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-109, server: 141.147.191.211, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-110, server: 138.3.222.204, port: 2053, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-111, server: 138.3.220.4, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-112, server: 141.147.169.131, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-113, server: 151.145.68.104, port: 2083, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-114, server: 151.145.66.219, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-40, server: 141.147.53.146, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-41, server: 138.2.153.254, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-42, server: 132.226.203.199, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-115, server: 141.147.165.179, port: 2087, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-116, server: 141.147.186.210, port: 8443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-117, server: 138.3.214.43, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: FRA-43, server: 140.238.80.225, port: 443, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
-  - {name: 日本-118, server: 158.101.150.74, port: 2096, type: vless, uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7, tls: true, alpn: [http/1.1], tfo: false, skip-cert-verify: true, servername: vpn.mufenglab.top, client-fingerprint: random, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: vpn.mufenglab.top}}}
+  - name: "内置·保底-10"
+    type: vless
+    server: 104.18.7.34
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-05"
+    type: vless
+    server: 104.16.88.7
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-13"
+    type: vless
+    server: 104.20.15.15
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-17"
+    type: vless
+    server: 104.24.12.10
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-02"
+    type: vless
+    server: 172.67.72.4
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-04"
+    type: vless
+    server: 104.16.66.7
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-12"
+    type: vless
+    server: 104.19.1.1
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-07"
+    type: vless
+    server: 104.17.2.7
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-01"
+    type: vless
+    server: 104.16.128.11
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-14"
+    type: vless
+    server: 104.20.1.1
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-20"
+    type: vless
+    server: 162.159.128.1
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-03"
+    type: vless
+    server: 104.17.201.77
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-09"
+    type: vless
+    server: 104.18.34.34
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-11"
+    type: vless
+    server: 104.19.191.31
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-08"
+    type: vless
+    server: 104.17.44.9
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-16"
+    type: vless
+    server: 104.21.2.1
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-18"
+    type: vless
+    server: 104.25.0.1
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-06"
+    type: vless
+    server: 104.16.98.7
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-19"
+    type: vless
+    server: 104.26.1.1
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "内置·保底-15"
+    type: vless
+    server: 104.21.23.1
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-54
+    type: vless
+    server: 152.42.235.119
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-42
+    type: vless
+    server: 178.239.117.198
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-20
+    type: vless
+    server: 119.28.162.98
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-07
+    type: vless
+    server: 168.107.36.135
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-03
+    type: vless
+    server: freeyx.cloudflare88.eu.org
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-31
+    type: vless
+    server: 117.55.228.249
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-06
+    type: vless
+    server: 45.152.65.100
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-46
+    type: vless
+    server: 45.77.134.188
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-15
+    type: vless
+    server: 178.93.160.236
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-40
+    type: vless
+    server: 103.201.130.31
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-34
+    type: vless
+    server: 185.132.125.163
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-58
+    type: vless
+    server: 192.241.219.221
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-05
+    type: vless
+    server: cdn.2020111.xyz
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-11
+    type: vless
+    server: 172.245.120.24
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-48
+    type: vless
+    server: 207.246.94.121
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-04
+    type: vless
+    server: 149.104.5.141
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-36
+    type: vless
+    server: 35.72.236.171
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-33
+    type: vless
+    server: 128.1.186.180
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-34
+    type: vless
+    server: 172.237.5.76
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-07
+    type: vless
+    server: 178.128.67.112
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-54
+    type: vless
+    server: 54.150.234.193
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-31
+    type: vless
+    server: 64.110.70.64
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-20
+    type: vless
+    server: 117.55.224.251
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-50
+    type: vless
+    server: 168.144.39.64
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-37
+    type: vless
+    server: 141.147.162.33
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-51
+    type: vless
+    server: 203.88.125.254
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-55
+    type: vless
+    server: 54.151.143.36
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-01
+    type: vless
+    server: 64.176.44.23
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-45
+    type: vless
+    server: 149.28.110.235
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-31
+    type: vless
+    server: 152.70.86.199
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-20
+    type: vless
+    server: 2.27.109.35
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-25
+    type: vless
+    server: 138.2.41.8
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-16
+    type: vless
+    server: 45.63.57.12
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-07
+    type: vless
+    server: 165.245.181.78
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-04
+    type: vless
+    server: 45.32.52.204
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-41
+    type: vless
+    server: 216.155.157.220
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-43
+    type: vless
+    server: 57.180.48.227
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-08
+    type: vless
+    server: 152.42.199.134
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-13
+    type: vless
+    server: 23.156.153.40
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-52
+    type: vless
+    server: 45.196.235.64
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-17
+    type: vless
+    server: 192.241.206.189
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-37
+    type: vless
+    server: 68.64.178.42
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-49
+    type: vless
+    server: 146.190.87.188
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-47
+    type: vless
+    server: 52.197.247.0
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-20
+    type: vless
+    server: 156.246.95.196
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-02
+    type: vless
+    server: 16.145.218.182
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-36
+    type: vless
+    server: 83.147.60.79
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-52
+    type: vless
+    server: 166.88.33.135
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-33
+    type: vless
+    server: 172.104.120.30
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-17
+    type: vless
+    server: f3058171cad.002404.xyz
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-06
+    type: vless
+    server: 140.245.65.122
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-18
+    type: vless
+    server: 193.134.209.165
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-13
+    type: vless
+    server: 157.228.130.240
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 台湾-06
+    type: vless
+    server: 82.152.91.210
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-53
+    type: vless
+    server: 141.11.91.16
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-19
+    type: vless
+    server: 45.39.199.98
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-12
+    type: vless
+    server: cfip.1323123.xyz
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-28
+    type: vless
+    server: 146.56.188.74
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-27
+    type: vless
+    server: 77.93.90.94
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-42
+    type: vless
+    server: 192.142.46.123
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-32
+    type: vless
+    server: 158.247.210.172
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-28
+    type: vless
+    server: 43.153.115.58
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-02
+    type: vless
+    server: speed.marisalnc.com
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-21
+    type: vless
+    server: 193.122.115.184
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-11
+    type: vless
+    server: 160.16.109.149
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 台湾-08
+    type: vless
+    server: 83.147.13.193
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-09
+    type: vless
+    server: 172.93.188.25
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-25
+    type: vless
+    server: 156.226.168.41
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-21
+    type: vless
+    server: 168.138.189.91
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 台湾-03
+    type: vless
+    server: 151.242.188.249
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-04
+    type: vless
+    server: 144.172.102.232
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-16
+    type: vless
+    server: 103.219.195.65
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-14
+    type: vless
+    server: 38.207.178.173
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-05
+    type: vless
+    server: 131.186.26.94
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-02
+    type: vless
+    server: 45.135.119.123
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-10
+    type: vless
+    server: 162.243.143.217
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-42
+    type: vless
+    server: 219.76.13.167
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-14
+    type: vless
+    server: cloudflare-ip.mofashi.ltd
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-12
+    type: vless
+    server: 129.212.229.240
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-52
+    type: vless
+    server: 167.179.75.237
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-14
+    type: vless
+    server: 160.16.120.16
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-30
+    type: vless
+    server: 13.158.86.30
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-24
+    type: vless
+    server: 96.9.228.241
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-20
+    type: vless
+    server: 152.42.212.65
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-50
+    type: vless
+    server: 117.55.235.86
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-21
+    type: vless
+    server: 219.76.13.169
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-10
+    type: vless
+    server: 134.185.87.38
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-08
+    type: vless
+    server: 45.32.250.130
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-53
+    type: vless
+    server: 141.147.174.243
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-01
+    type: vless
+    server: cloudflare.182682.xyz
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-38
+    type: vless
+    server: 85.121.245.205
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-33
+    type: vless
+    server: 205.186.76.141
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-40
+    type: vless
+    server: 103.97.200.42
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-27
+    type: vless
+    server: 45.221.115.170
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-44
+    type: vless
+    server: 52.195.211.96
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-13
+    type: vless
+    server: cnamefuckxxs.yuchen.icu
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-57
+    type: vless
+    server: 152.42.187.204
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-30
+    type: vless
+    server: 138.197.209.118
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-24
+    type: vless
+    server: fn.130519.xyz
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-11
+    type: vless
+    server: 45.202.248.172
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-03
+    type: vless
+    server: 45.32.44.220
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-04
+    type: vless
+    server: 43.164.132.109
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-32
+    type: vless
+    server: 144.225.246.20
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-03
+    type: vless
+    server: 45.63.49.182
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-34
+    type: vless
+    server: 117.55.235.235
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-12
+    type: vless
+    server: 123.111.169.70
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-21
+    type: vless
+    server: 107.170.244.118
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-51
+    type: vless
+    server: 89.28.239.57
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-28
+    type: vless
+    server: 165.245.178.114
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-53
+    type: vless
+    server: 141.148.159.253
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-04
+    type: vless
+    server: 128.1.186.117
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-23
+    type: vless
+    server: 202.182.96.10
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-05
+    type: vless
+    server: 57.182.103.115
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-24
+    type: vless
+    server: 178.128.125.110
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-27
+    type: vless
+    server: 64.110.82.71
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-25
+    type: vless
+    server: saas.sin.fan
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-17
+    type: vless
+    server: 140.245.70.145
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-39
+    type: vless
+    server: 139.180.202.209
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-09
+    type: vless
+    server: 45.192.242.199
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-17
+    type: vless
+    server: 140.238.50.134
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-44
+    type: vless
+    server: 168.144.41.69
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-55
+    type: vless
+    server: 103.69.128.221
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-32
+    type: vless
+    server: 122.10.119.252
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-07
+    type: vless
+    server: 172.93.188.144
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: "📊 已用: 2.5% · 剩余: 97499次"
+    type: vless
+    server: 54.150.192.0
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-04
+    type: vless
+    server: bestcf.top
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-15
+    type: vless
+    server: 115155.xyz
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-03
+    type: vless
+    server: 134.209.108.21
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-50
+    type: vless
+    server: 103.193.172.196
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-46
+    type: vless
+    server: 113.20.2.9
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-27
+    type: vless
+    server: 43.170.8.95
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-41
+    type: vless
+    server: 45.192.249.158
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-37
+    type: vless
+    server: 165.22.99.110
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-25
+    type: vless
+    server: 152.67.199.150
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-58
+    type: vless
+    server: 54.249.160.228
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-44
+    type: vless
+    server: 2.27.132.136
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-06
+    type: vless
+    server: 107.161.24.195
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-19
+    type: vless
+    server: 166.88.100.98
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-29
+    type: vless
+    server: 103.219.194.151
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-16
+    type: vless
+    server: cname.xirancdn.us
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-01
+    type: vless
+    server: 219.76.13.177
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-03
+    type: vless
+    server: 149.104.24.132
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-23
+    type: vless
+    server: 159.223.79.119
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-27
+    type: vless
+    server: 45.77.122.187
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-48
+    type: vless
+    server: 178.239.117.24
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-47
+    type: vless
+    server: 34.96.247.17
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-38
+    type: vless
+    server: 167.104.100.76
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-58
+    type: vless
+    server: 188.166.214.16
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-07
+    type: vless
+    server: cf.0sm.com
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-20
+    type: vless
+    server: cf.877771.xyz
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-30
+    type: vless
+    server: 54.116.249.102
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-40
+    type: vless
+    server: 166.1.160.221
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-15
+    type: vless
+    server: 205.196.81.159
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-50
+    type: vless
+    server: 54.150.132.91
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 台湾-07
+    type: vless
+    server: 85.237.207.141
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-18
+    type: vless
+    server: 157.230.248.87
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-31
+    type: vless
+    server: 154.16.183.151
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-05
+    type: vless
+    server: 168.144.33.100
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-21
+    type: vless
+    server: 149.28.22.234
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-51
+    type: vless
+    server: 149.104.31.208
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-49
+    type: vless
+    server: 172.104.80.248
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 台湾-01
+    type: vless
+    server: 188.253.6.249
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-42
+    type: vless
+    server: 71.168.153.36
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-36
+    type: vless
+    server: 45.39.60.163
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-48
+    type: vless
+    server: 2.27.109.236
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-06
+    type: vless
+    server: cfip.cfcdn.vip
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-46
+    type: vless
+    server: 185.115.207.58
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-22
+    type: vless
+    server: 68.232.175.194
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-18
+    type: vless
+    server: 8.889288.xyz
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-23
+    type: vless
+    server: cdns.doon.eu.org
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-34
+    type: vless
+    server: 5.34.176.71
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-37
+    type: vless
+    server: 203.88.118.80
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-26
+    type: vless
+    server: 82.27.116.181
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-18
+    type: vless
+    server: 161.33.135.154
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-46
+    type: vless
+    server: 38.55.198.250
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-23
+    type: vless
+    server: 103.143.81.178
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-43
+    type: vless
+    server: 185.92.47.93
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-45
+    type: vless
+    server: 167.179.119.229
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-40
+    type: vless
+    server: 139.180.154.75
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-48
+    type: vless
+    server: 165.22.104.36
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-38
+    type: vless
+    server: 160.16.209.61
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-24
+    type: vless
+    server: 54.180.151.15
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-25
+    type: vless
+    server: 152.42.254.219
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-01
+    type: vless
+    server: 203.88.127.175
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-43
+    type: vless
+    server: 46.137.229.208
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-35
+    type: vless
+    server: 38.190.210.250
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-56
+    type: vless
+    server: 134.199.213.162
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-16
+    type: vless
+    server: 3.112.67.101
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-02
+    type: vless
+    server: 172.104.185.40
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-22
+    type: vless
+    server: 154.16.183.190
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-29
+    type: vless
+    server: 141.164.34.193
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-12
+    type: vless
+    server: 172.236.241.240
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-35
+    type: vless
+    server: 84.247.155.106
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-09
+    type: vless
+    server: 45.32.127.54
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-32
+    type: vless
+    server: 216.23.87.50
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-13
+    type: vless
+    server: 141.164.44.60
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-01
+    type: vless
+    server: 46.250.231.61
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-11
+    type: vless
+    server: cf.zerone-cdn.pp.ua
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-43
+    type: vless
+    server: 152.53.211.127
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-56
+    type: vless
+    server: 138.2.66.236
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-02
+    type: vless
+    server: 156.246.93.242
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-26
+    type: vless
+    server: 130.94.29.155
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-12
+    type: vless
+    server: 103.240.199.7
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-14
+    type: vless
+    server: 13.212.207.124
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-11
+    type: vless
+    server: 124.156.202.172
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-25
+    type: vless
+    server: 185.219.7.206
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-35
+    type: vless
+    server: 172.245.180.180
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-39
+    type: vless
+    server: 140.245.97.215
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-47
+    type: vless
+    server: 172.236.135.14
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-29
+    type: vless
+    server: 203.88.123.113
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-26
+    type: vless
+    server: 159.223.95.46
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-12
+    type: vless
+    server: 54.168.245.61
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-23
+    type: vless
+    server: 131.186.16.166
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-29
+    type: vless
+    server: 108.171.45.101
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-08
+    type: vless
+    server: cf.090227.xyz
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-26
+    type: vless
+    server: 64.176.36.17
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-53
+    type: vless
+    server: 5.223.21.240
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-29
+    type: vless
+    server: 161.118.219.55
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-33
+    type: vless
+    server: 82.27.116.182
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 台湾-04
+    type: vless
+    server: 140.235.39.19
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-17
+    type: vless
+    server: 38.147.171.13
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-19
+    type: vless
+    server: cdn.tzpro.xyz
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-09
+    type: vless
+    server: cf.zhetengsha.eu.org
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-44
+    type: vless
+    server: 40.160.252.64
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-47
+    type: vless
+    server: 172.86.105.183
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-45
+    type: vless
+    server: 45.149.186.133
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-19
+    type: vless
+    server: 149.248.32.207
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-56
+    type: vless
+    server: 149.104.26.89
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 优选IP-10
+    type: vless
+    server: cloudflare.9jy.cc
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-58
+    type: vless
+    server: 96.9.228.216
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-15
+    type: vless
+    server: 64.176.230.50
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-45
+    type: vless
+    server: 167.71.217.55
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-24
+    type: vless
+    server: 138.124.123.201
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-30
+    type: vless
+    server: 207.148.73.18
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-22
+    type: vless
+    server: 167.179.95.242
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-01
+    type: vless
+    server: 152.67.210.234
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-57
+    type: vless
+    server: 138.2.52.92
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-19
+    type: vless
+    server: 47.129.4.128
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-49
+    type: vless
+    server: 47.239.4.246
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-10
+    type: vless
+    server: 205.189.160.50
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-15
+    type: vless
+    server: 149.104.29.188
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-19
+    type: vless
+    server: 193.122.119.241
+    port: 443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-17
+    type: vless
+    server: 51.79.241.23
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-15
+    type: vless
+    server: 64.176.38.23
+    port: 2083
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-18
+    type: vless
+    server: 154.41.80.155
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-28
+    type: vless
+    server: 43.254.164.50
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-10
+    type: vless
+    server: 152.70.237.30
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-39
+    type: vless
+    server: 149.104.24.57
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-14
+    type: vless
+    server: 158.247.253.111
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-05
+    type: vless
+    server: 103.11.77.93
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-38
+    type: vless
+    server: 45.63.94.127
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-11
+    type: vless
+    server: 64.110.79.66
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 台湾-02
+    type: vless
+    server: 45.207.158.194
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-16
+    type: vless
+    server: 134.185.88.235
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-05
+    type: vless
+    server: 103.143.81.222
+    port: 2053
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-09
+    type: vless
+    server: 117.55.231.223
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-41
+    type: vless
+    server: 83.229.123.11
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-33
+    type: vless
+    server: 43.155.221.27
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-22
+    type: vless
+    server: 194.87.10.38
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-26
+    type: vless
+    server: 159.195.233.11
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-55
+    type: vless
+    server: 155.248.182.198
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-06
+    type: vless
+    server: 216.73.158.223
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-02
+    type: vless
+    server: 146.56.187.1
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-35
+    type: vless
+    server: 149.118.55.215
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-23
+    type: vless
+    server: 23.128.36.44
+    port: 2096
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-41
+    type: vless
+    server: 152.42.198.52
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-18
+    type: vless
+    server: 131.186.25.156
+    port: 2087
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-49
+    type: vless
+    server: 205.196.83.154
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-54
+    type: vless
+    server: 23.254.246.254
+    port: 2083
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 美国-08
+    type: vless
+    server: 217.177.35.182
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 台湾-09
+    type: vless
+    server: 83.147.14.62
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-08
+    type: vless
+    server: 45.221.115.25
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-34
+    type: vless
+    server: 168.107.40.4
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-10
+    type: vless
+    server: 45.76.222.30
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-56
+    type: vless
+    server: 84.247.157.78
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 香港-54
+    type: vless
+    server: 45.38.60.153
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 日本-51
+    type: vless
+    server: 45.196.233.233
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 韩国-08
+    type: vless
+    server: 64.176.226.26
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-52
+    type: vless
+    server: 134.185.93.131
+    port: 8443
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
+  - name: 新加坡-36
+    type: vless
+    server: 5.34.177.212
+    port: 2053
+    uuid: 5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    alpn: [http/1.1]
+    servername: cf.mufenglab.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/5d6d0bce-50b7-4ea5-8d3c-4d691187ddd7?ed=2048"
+      headers:
+        Host: cf.mufenglab.top
 
+# 监听器与策略组由订阅生成时按实际节点动态输出（见 generateClash / buildClashGroups）：
+# 有节点的地区才生成对应分组与监听器，无节点不占位（地区归桶由节点名识别 + 机房落点标注）
+
+# ==================== 核心配置 ====================
 mode: rule
 port: 7890
 socks-port: 7891
@@ -350,30 +4987,45 @@ listeners:
   - {name: SS-IN,  type: shadowsocks, listen: '::', port: 10000, udp: true, password: Xf3#Lp9WqZ, cipher: aes-256-gcm}
   # Mixed监听器 - 分地区专用端口 玩法：本地客户端或插件，实现分地区访问
   - {name: MIXED-R0, type: mixed, port: 50000, proxy: 其它节点}
-  - {name: MIXED-KR, type: mixed, port: 50001, proxy: 韩国节点}
+  - {name: MIXED-SG, type: mixed, port: 50001, proxy: 新加坡节点}
   - {name: MIXED-JP, type: mixed, port: 50002, proxy: 日本节点}
-  - {name: MIXED-SG, type: mixed, port: 50003, proxy: 新加坡节点}
+  - {name: MIXED-KR, type: mixed, port: 50003, proxy: 韩国节点}
   - {name: MIXED-US, type: mixed, port: 50004, proxy: 美国节点}
   - {name: MIXED-HK, type: mixed, port: 50005, proxy: 香港节点}
   - {name: MIXED-TW, type: mixed, port: 50006, proxy: 台湾节点}
   - {name: MIXED-AL, type: mixed, port: 50007, proxy: 一键连接}
 
 # ==================== 策略组 ====================
-
 proxy-groups:
-  - {name: 一键连接, type: select, proxies: [自动选择, 故障转移, 其它节点, 日本节点, 美国节点, 全部节点, 直接连接]}
+  # 主入口：默认自动选择延迟最低节点，可手动切换各地区 / 全部节点 / 直接连接
+  - {name: 一键连接, type: select, proxies: [自动选择, 故障转移, 其它节点, 新加坡节点, 日本节点, 韩国节点, 美国节点, 香港节点, 台湾节点, 全部节点, 直接连接]}
+  # 自动选择：隐藏（面板不可手动选择），纯自动优选延时最低节点；故障转移：按序自动切换
   - {name: 自动选择, type: url-test, include-all: true, url: 'https://www.gstatic.com/generate_204', interval: 1200, timeout: 8000, expected-status: '204', lazy: true, hidden: true, empty-fallback: REJECT}
-  - {name: 故障转移, type: fallback, proxies: [其它节点, 日本节点, 美国节点, 全部节点], url: 'https://www.gstatic.com/generate_204', interval: 1200, timeout: 8000, expected-status: '204', lazy: true, empty-fallback: REJECT}
-  - {name: 其它节点, type: select, proxies: [其它自动, FRA-01, FRA-02, FRA-03, FRA-04, FRA-05, FRA-06, FRA-07, FRA-08, FRA-09, FRA-10, FRA-11, FRA-12, FRA-13, FRA-14, FRA-15, FRA-16, FRA-17, FRA-18, FRA-19, FRA-20, FRA-21, FRA-22, FRA-23, FRA-24, FRA-25, FRA-26, FRA-27, FRA-28, FRA-29, FRA-30, FRA-31, FRA-32, FRA-33, FRA-34, FRA-35, FRA-36, FRA-37, FRA-38, FRA-39, FRA-40, FRA-41, FRA-42, FRA-43, AMS-01, AMS-02, AMS-03, AMS-04]}
-  - {name: 其它自动, type: url-test, proxies: [FRA-01, FRA-02, FRA-03, FRA-04, FRA-05, FRA-06, FRA-07, FRA-08, FRA-09, FRA-10, FRA-11, FRA-12, FRA-13, FRA-14, FRA-15, FRA-16, FRA-17, FRA-18, FRA-19, FRA-20, FRA-21, FRA-22, FRA-23, FRA-24, FRA-25, FRA-26, FRA-27, FRA-28, FRA-29, FRA-30, FRA-31, FRA-32, FRA-33, FRA-34, FRA-35, FRA-36, FRA-37, FRA-38, FRA-39, FRA-40, FRA-41, FRA-42, FRA-43, AMS-01, AMS-02, AMS-03, AMS-04], url: 'https://www.gstatic.com/generate_204', interval: 0, lazy: true, empty-fallback: REJECT, hidden: true}
-  - {name: 日本节点, type: select, proxies: [日本自动, 日本-01, 日本-02, 日本-03, 日本-04, 日本-05, 日本-06, 日本-07, 日本-08, 日本-09, 日本-10, 日本-11, 日本-12, 日本-13, 日本-14, 日本-15, 日本-16, 日本-17, 日本-18, 日本-19, 日本-20, 日本-21, 日本-22, 日本-23, 日本-24, 日本-25, 日本-26, 日本-27, 日本-28, 日本-29, 日本-30, 日本-31, 日本-32, 日本-33, 日本-34, 日本-35, 日本-36, 日本-37, 日本-38, 日本-39, 日本-40, 日本-41, 日本-42, 日本-43, 日本-44, 日本-45, 日本-46, 日本-47, 日本-48, 日本-49, 日本-50, 日本-51, 日本-52, 日本-53, 日本-54, 日本-55, 日本-56, 日本-57, 日本-58, 日本-59, 日本-60, 日本-61, 日本-62, 日本-63, 日本-64, 日本-65, 日本-66, 日本-67, 日本-68, 日本-69, 日本-70, 日本-71, 日本-72, 日本-73, 日本-74, 日本-75, 日本-76, 日本-77, 日本-78, 日本-79, 日本-80, 日本-81, 日本-82, 日本-83, 日本-84, 日本-85, 日本-86, 日本-87, 日本-88, 日本-89, 日本-90, 日本-91, 日本-92, 日本-93, 日本-94, 日本-95, 日本-96, 日本-97, 日本-98, 日本-99, 日本-100, 日本-101, 日本-102, 日本-103, 日本-104, 日本-105, 日本-106, 日本-107, 日本-108, 日本-109, 日本-110, 日本-111, 日本-112, 日本-113, 日本-114, 日本-115, 日本-116, 日本-117, 日本-118]}
-  - {name: 日本自动, type: url-test, proxies: [日本-01, 日本-02, 日本-03, 日本-04, 日本-05, 日本-06, 日本-07, 日本-08, 日本-09, 日本-10, 日本-11, 日本-12, 日本-13, 日本-14, 日本-15, 日本-16, 日本-17, 日本-18, 日本-19, 日本-20, 日本-21, 日本-22, 日本-23, 日本-24, 日本-25, 日本-26, 日本-27, 日本-28, 日本-29, 日本-30, 日本-31, 日本-32, 日本-33, 日本-34, 日本-35, 日本-36, 日本-37, 日本-38, 日本-39, 日本-40, 日本-41, 日本-42, 日本-43, 日本-44, 日本-45, 日本-46, 日本-47, 日本-48, 日本-49, 日本-50, 日本-51, 日本-52, 日本-53, 日本-54, 日本-55, 日本-56, 日本-57, 日本-58, 日本-59, 日本-60, 日本-61, 日本-62, 日本-63, 日本-64, 日本-65, 日本-66, 日本-67, 日本-68, 日本-69, 日本-70, 日本-71, 日本-72, 日本-73, 日本-74, 日本-75, 日本-76, 日本-77, 日本-78, 日本-79, 日本-80, 日本-81, 日本-82, 日本-83, 日本-84, 日本-85, 日本-86, 日本-87, 日本-88, 日本-89, 日本-90, 日本-91, 日本-92, 日本-93, 日本-94, 日本-95, 日本-96, 日本-97, 日本-98, 日本-99, 日本-100, 日本-101, 日本-102, 日本-103, 日本-104, 日本-105, 日本-106, 日本-107, 日本-108, 日本-109, 日本-110, 日本-111, 日本-112, 日本-113, 日本-114, 日本-115, 日本-116, 日本-117, 日本-118], url: 'https://www.gstatic.com/generate_204', interval: 0, lazy: true, empty-fallback: REJECT, hidden: true}
-  - {name: 美国节点, type: select, proxies: [美国自动, 美国-01]}
-  - {name: 美国自动, type: url-test, proxies: [美国-01], url: 'https://www.gstatic.com/generate_204', interval: 0, lazy: true, empty-fallback: REJECT, hidden: true}
+  - {name: 故障转移, type: fallback, proxies: [其它节点, 新加坡节点, 日本节点, 韩国节点, 美国节点, 香港节点, 台湾节点, 全部节点], url: 'https://www.gstatic.com/generate_204', interval: 1200, timeout: 8000, expected-status: '204', lazy: true, empty-fallback: REJECT}
+  # 其它（44 节点）：默认选中「其它自动」=未开启定时探测，固定使用该地区首个节点，也可手动指定
+  - {name: 其它节点, type: select, proxies: [其它自动, "内置·保底-10", "内置·保底-05", "内置·保底-13", "内置·保底-17", "内置·保底-02", "内置·保底-04", "内置·保底-12", "内置·保底-07", "内置·保底-01", "内置·保底-14", "内置·保底-20", "内置·保底-03", "内置·保底-09", "内置·保底-11", "内置·保底-08", "内置·保底-16", "内置·保底-18", "内置·保底-06", "内置·保底-19", "内置·保底-15", 优选IP-03, 优选IP-05, 优选IP-17, 优选IP-12, 优选IP-02, 优选IP-14, 优选IP-01, 优选IP-13, 优选IP-24, 优选IP-25, "📊 已用: 2.5% · 剩余: 97499次", 优选IP-04, 优选IP-15, 优选IP-16, 优选IP-07, 优选IP-20, 优选IP-06, 优选IP-18, 优选IP-23, 优选IP-11, 优选IP-08, 优选IP-19, 优选IP-09, 优选IP-10]}
+  - {name: 其它自动, type: url-test, proxies: ["内置·保底-10", "内置·保底-05", "内置·保底-13", "内置·保底-17", "内置·保底-02", "内置·保底-04", "内置·保底-12", "内置·保底-07", "内置·保底-01", "内置·保底-14", "内置·保底-20", "内置·保底-03", "内置·保底-09", "内置·保底-11", "内置·保底-08", "内置·保底-16", "内置·保底-18", "内置·保底-06", "内置·保底-19", "内置·保底-15", 优选IP-03, 优选IP-05, 优选IP-17, 优选IP-12, 优选IP-02, 优选IP-14, 优选IP-01, 优选IP-13, 优选IP-24, 优选IP-25, "📊 已用: 2.5% · 剩余: 97499次", 优选IP-04, 优选IP-15, 优选IP-16, 优选IP-07, 优选IP-20, 优选IP-06, 优选IP-18, 优选IP-23, 优选IP-11, 优选IP-08, 优选IP-19, 优选IP-09, 优选IP-10], url: 'https://www.gstatic.com/generate_204', interval: 0, lazy: true, empty-fallback: REJECT, hidden: true}
+  # 新加坡（55 节点）：默认选中「新加坡自动」=未开启定时探测，固定使用该地区首个节点，也可手动指定
+  - {name: 新加坡节点, type: select, proxies: [新加坡自动, 新加坡-54, 新加坡-17, 新加坡-15, 新加坡-33, 新加坡-50, 新加坡-55, 新加坡-07, 新加坡-08, 新加坡-49, 新加坡-13, 新加坡-27, 新加坡-42, 新加坡-16, 新加坡-21, 新加坡-12, 新加坡-20, 新加坡-22, 新加坡-10, 新加坡-57, 新加坡-51, 新加坡-28, 新加坡-04, 新加坡-24, 新加坡-44, 新加坡-35, 新加坡-41, 新加坡-03, 新加坡-37, 新加坡-23, 新加坡-38, 新加坡-58, 新加坡-18, 新加坡-05, 新加坡-46, 新加坡-34, 新加坡-40, 新加坡-48, 新加坡-25, 新加坡-43, 新加坡-02, 新加坡-09, 新加坡-01, 新加坡-56, 新加坡-14, 新加坡-11, 新加坡-39, 新加坡-47, 新加坡-26, 新加坡-53, 新加坡-29, 新加坡-45, 新加坡-30, 新加坡-52, 新加坡-19, 新加坡-36]}
+  - {name: 新加坡自动, type: url-test, proxies: [新加坡-54, 新加坡-17, 新加坡-15, 新加坡-33, 新加坡-50, 新加坡-55, 新加坡-07, 新加坡-08, 新加坡-49, 新加坡-13, 新加坡-27, 新加坡-42, 新加坡-16, 新加坡-21, 新加坡-12, 新加坡-20, 新加坡-22, 新加坡-10, 新加坡-57, 新加坡-51, 新加坡-28, 新加坡-04, 新加坡-24, 新加坡-44, 新加坡-35, 新加坡-41, 新加坡-03, 新加坡-37, 新加坡-23, 新加坡-38, 新加坡-58, 新加坡-18, 新加坡-05, 新加坡-46, 新加坡-34, 新加坡-40, 新加坡-48, 新加坡-25, 新加坡-43, 新加坡-02, 新加坡-09, 新加坡-01, 新加坡-56, 新加坡-14, 新加坡-11, 新加坡-39, 新加坡-47, 新加坡-26, 新加坡-53, 新加坡-29, 新加坡-45, 新加坡-30, 新加坡-52, 新加坡-19, 新加坡-36], url: 'https://www.gstatic.com/generate_204', interval: 0, lazy: true, empty-fallback: REJECT, hidden: true}
+  # 日本（54 节点）：默认选中「日本自动」=未开启定时探测，固定使用该地区首个节点，也可手动指定
+  - {name: 日本节点, type: select, proxies: [日本自动, 日本-42, 日本-46, 日本-40, 日本-15, 日本-36, 日本-34, 日本-54, 日本-37, 日本-01, 日本-31, 日本-25, 日本-04, 日本-43, 日本-47, 日本-20, 日本-33, 日本-11, 日本-52, 日本-14, 日本-30, 日本-08, 日本-53, 日本-44, 日本-03, 日本-55, 日本-06, 日本-23, 日本-05, 日本-39, 日本-09, 日本-17, 日本-27, 日本-41, 日本-58, 日本-19, 日本-48, 日本-50, 日本-21, 日本-49, 日本-18, 日本-10, 日本-45, 日本-38, 日本-16, 日本-35, 日本-56, 日本-32, 日本-02, 日本-12, 日本-29, 日本-26, 日本-51, 日本-22, 日本-57]}
+  - {name: 日本自动, type: url-test, proxies: [日本-42, 日本-46, 日本-40, 日本-15, 日本-36, 日本-34, 日本-54, 日本-37, 日本-01, 日本-31, 日本-25, 日本-04, 日本-43, 日本-47, 日本-20, 日本-33, 日本-11, 日本-52, 日本-14, 日本-30, 日本-08, 日本-53, 日本-44, 日本-03, 日本-55, 日本-06, 日本-23, 日本-05, 日本-39, 日本-09, 日本-17, 日本-27, 日本-41, 日本-58, 日本-19, 日本-48, 日本-50, 日本-21, 日本-49, 日本-18, 日本-10, 日本-45, 日本-38, 日本-16, 日本-35, 日本-56, 日本-32, 日本-02, 日本-12, 日本-29, 日本-26, 日本-51, 日本-22, 日本-57], url: 'https://www.gstatic.com/generate_204', interval: 0, lazy: true, empty-fallback: REJECT, hidden: true}
+  # 韩国（30 节点）：默认选中「韩国自动」=未开启定时探测，固定使用该地区首个节点，也可手动指定
+  - {name: 韩国节点, type: select, proxies: [韩国自动, 韩国-20, 韩国-07, 韩国-31, 韩国-10, 韩国-14, 韩国-11, 韩国-06, 韩国-28, 韩国-32, 韩国-21, 韩国-05, 韩国-33, 韩国-04, 韩国-12, 韩国-27, 韩国-02, 韩国-17, 韩国-18, 韩国-25, 韩国-30, 韩国-34, 韩国-24, 韩国-29, 韩国-13, 韩国-26, 韩国-23, 韩国-15, 韩国-08, 韩国-01, 韩国-19]}
+  - {name: 韩国自动, type: url-test, proxies: [韩国-20, 韩国-07, 韩国-31, 韩国-10, 韩国-14, 韩国-11, 韩国-06, 韩国-28, 韩国-32, 韩国-21, 韩国-05, 韩国-33, 韩国-04, 韩国-12, 韩国-27, 韩国-02, 韩国-17, 韩国-18, 韩国-25, 韩国-30, 韩国-34, 韩国-24, 韩国-29, 韩国-13, 韩国-26, 韩国-23, 韩国-15, 韩国-08, 韩国-01, 韩国-19], url: 'https://www.gstatic.com/generate_204', interval: 0, lazy: true, empty-fallback: REJECT, hidden: true}
+  # 美国（53 节点）：默认选中「美国自动」=未开启定时探测，固定使用该地区首个节点，也可手动指定
+  - {name: 美国节点, type: select, proxies: [美国自动, 美国-31, 美国-18, 美国-58, 美国-11, 美国-48, 美国-07, 美国-20, 美国-51, 美国-45, 美国-05, 美国-16, 美国-41, 美国-38, 美国-17, 美国-02, 美国-52, 美国-28, 美国-09, 美国-04, 美国-10, 美国-50, 美国-33, 美国-26, 美国-30, 美国-32, 美国-03, 美国-34, 美国-21, 美国-53, 美国-23, 美国-46, 美国-49, 美国-06, 美国-27, 美国-40, 美国-15, 美国-54, 美国-08, 美国-42, 美国-36, 美国-22, 美国-37, 美国-01, 美国-56, 美国-12, 美国-43, 美国-25, 美国-35, 美国-29, 美国-44, 美国-47, 美国-19, 美国-24]}
+  - {name: 美国自动, type: url-test, proxies: [美国-31, 美国-18, 美国-58, 美国-11, 美国-48, 美国-07, 美国-20, 美国-51, 美国-45, 美国-05, 美国-16, 美国-41, 美国-38, 美国-17, 美国-02, 美国-52, 美国-28, 美国-09, 美国-04, 美国-10, 美国-50, 美国-33, 美国-26, 美国-30, 美国-32, 美国-03, 美国-34, 美国-21, 美国-53, 美国-23, 美国-46, 美国-49, 美国-06, 美国-27, 美国-40, 美国-15, 美国-54, 美国-08, 美国-42, 美国-36, 美国-22, 美国-37, 美国-01, 美国-56, 美国-12, 美国-43, 美国-25, 美国-35, 美国-29, 美国-44, 美国-47, 美国-19, 美国-24], url: 'https://www.gstatic.com/generate_204', interval: 0, lazy: true, empty-fallback: REJECT, hidden: true}
+  # 香港（56 节点）：默认选中「香港自动」=未开启定时探测，固定使用该地区首个节点，也可手动指定
+  - {name: 香港节点, type: select, proxies: [香港自动, 香港-06, 香港-34, 香港-04, 香港-28, 香港-39, 香港-20, 香港-13, 香港-52, 香港-37, 香港-36, 香港-18, 香港-53, 香港-19, 香港-09, 香港-25, 香港-05, 香港-16, 香港-41, 香港-14, 香港-02, 香港-42, 香港-24, 香港-21, 香港-38, 香港-40, 香港-27, 香港-11, 香港-55, 香港-32, 香港-07, 香港-50, 香港-44, 香港-29, 香港-01, 香港-03, 香港-47, 香港-31, 香港-51, 香港-08, 香港-48, 香港-26, 香港-46, 香港-23, 香港-43, 香港-35, 香港-22, 香港-12, 香港-54, 香港-33, 香港-17, 香港-45, 香港-56, 香港-58, 香港-49, 香港-10, 香港-15]}
+  - {name: 香港自动, type: url-test, proxies: [香港-06, 香港-34, 香港-04, 香港-28, 香港-39, 香港-20, 香港-13, 香港-52, 香港-37, 香港-36, 香港-18, 香港-53, 香港-19, 香港-09, 香港-25, 香港-05, 香港-16, 香港-41, 香港-14, 香港-02, 香港-42, 香港-24, 香港-21, 香港-38, 香港-40, 香港-27, 香港-11, 香港-55, 香港-32, 香港-07, 香港-50, 香港-44, 香港-29, 香港-01, 香港-03, 香港-47, 香港-31, 香港-51, 香港-08, 香港-48, 香港-26, 香港-46, 香港-23, 香港-43, 香港-35, 香港-22, 香港-12, 香港-54, 香港-33, 香港-17, 香港-45, 香港-56, 香港-58, 香港-49, 香港-10, 香港-15], url: 'https://www.gstatic.com/generate_204', interval: 0, lazy: true, empty-fallback: REJECT, hidden: true}
+  # 台湾（8 节点）：默认选中「台湾自动」=未开启定时探测，固定使用该地区首个节点，也可手动指定
+  - {name: 台湾节点, type: select, proxies: [台湾自动, 台湾-02, 台湾-06, 台湾-08, 台湾-03, 台湾-07, 台湾-01, 台湾-09, 台湾-04]}
+  - {name: 台湾自动, type: url-test, proxies: [台湾-02, 台湾-06, 台湾-08, 台湾-03, 台湾-07, 台湾-01, 台湾-09, 台湾-04], url: 'https://www.gstatic.com/generate_204', interval: 0, lazy: true, empty-fallback: REJECT, hidden: true}
+  # 全部节点（手动挑选任意节点；首个选项「自动选择」=全部节点中最快）
   - {name: 全部节点, type: select, include-all: true, proxies: [自动选择]}
   - {name: 直接连接, type: select, proxies: [DIRECT]}
-
-
 
 
 # ==================== 规则路由 ====================
@@ -475,3 +5127,5 @@ rule-providers:
   ChinaIP:        {<<: *BehaviorIP, url: https://cf.mufenglab.top/crules/3143c04c5861/ChinaIP.mrs}
 
 # ==================== EOF ====================
+
+
